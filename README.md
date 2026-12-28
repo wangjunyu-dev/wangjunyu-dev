@@ -114,6 +114,7 @@
 
 ## 找到我
 
-GitHub：[@18179345965](https://github.com/18179345965) · Gitee：[@qwer4126](https://gitee.com/qwer4126)
+GitHub：[@wangjunyu-dev](https://github.com/wangjunyu-dev) · Gitee：[@qwer4126](https://gitee.com/qwer4126)
 
 两个平台内容一致，随便哪个都能看。有问题开 issue，我会回。
+
