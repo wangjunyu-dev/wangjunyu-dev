@@ -24,6 +24,8 @@
 
 线上还在跑。
 
+仓库：[cxcy-center-system](https://github.com/wangjunyu-dev/cxcy-center-system)（脱敏展示版）· 原型：[cxcy-ui-prototypes](https://github.com/wangjunyu-dev/cxcy-ui-prototypes) · [线上演示](http://124.222.69.201/api/index.html)
+
 ## 二、数字分身（本地 RAG）
 
 **2026.06 – 12 · Python + Ollama + 向量检索**
@@ -35,6 +37,8 @@
 卡在两处。一是分块，按字数硬切，把一段完整的话切成两半，检索出来前言不搭后语；二是没有重排，召回的东西经常不对，只能人工看结果一个个调参数。
 
 现在语料 2400 多块、66 万字。所有数据不出本机，这点我从一开始就没让过步。
+
+仓库：[digital-twin-local-rag](https://github.com/wangjunyu-dev/digital-twin-local-rag)（只有管线代码，语料是别人的聊天记录，不公开）
 
 ## 三、数据结构课设三套
 
@@ -50,6 +54,8 @@
 
 三套都是一个人写完的，那两周基本没睡好。现在回头看，第二套和第三套里的东西比第一套有意思得多——第一套只能证明我会用 Tkinter。
 
+这三套的代码在私有仓库里（里面有学号、姓名、交上去的实验报告原件），技术和踩坑记在 [private-projects.md](https://github.com/wangjunyu-dev/learning-journey/blob/main/private-projects.md)。
+
 ## 四、雷霆战机
 
 **2026.06.24 · 单文件 HTML + Canvas，2922 行**
@@ -62,6 +68,8 @@
 
 后来没改。但那是第一次做出"能玩"的东西，跟我之前写的所有控制台程序都不一样。
 
+仓库：[thunder-fighter](https://github.com/wangjunyu-dev/thunder-fighter)
+
 ## 五、Qt CSV 阅读器
 
 **2026.05 · C++ + Qt6 + CMake**
@@ -71,6 +79,8 @@
 功能很简单：打开 CSV，按行列塞进 `QTableWidget`，处理引号和转义。
 
 用 `QTableWidget` 直接塞数据，几千行就开始卡。正经做法是 `QAbstractTableModel` 加视图，这个我后来才知道。
+
+仓库：[qt-csv-viewer](https://github.com/wangjunyu-dev/qt-csv-viewer)
 
 ## 六、校园身份权限库
 
@@ -82,7 +92,17 @@
 
 第一版索引只建了主键和外键，一慢才发现问题：索引得按查询模式建，不是按"看起来该有的字段"建。外键还指错过主表。
 
-## 七、期末刷题页
+仓库：[campus-iam-db](https://github.com/wangjunyu-dev/campus-iam-db)
+
+## 七、员工管理系统
+
+**2026.秋 · Java Swing + JDBC + MySQL**
+
+Java 课的进阶作业，照着"能真用"的标准写的：三级权限（管理员/人事/普通员工）、分页加多条件组合查询、TXT 批量导入导出、22 项冒烟测试。界面是 Swing 手拖的，没有布局框架，改一个字段就得挪一排控件——这也是我后来不太想碰 Swing 的原因。
+
+仓库：[employee-management-system](https://github.com/wangjunyu-dev/employee-management-system)
+
+## 八、期末刷题页
 
 **2026.12 · HTML + 原生 JS**
 
@@ -90,7 +110,18 @@
 
 题库是直接写在 HTML 里的，这是偷懒。正确做法是抽成 JSON 再加渲染层，改一道题不用动三个文件。
 
+仓库：[exam-review](https://github.com/wangjunyu-dev/exam-review)
+
 ---
+
+## 看不见的那部分
+
+作业仓库（C 语言、数据结构、Java 课）都设成私有了。原因很实在：文件名和文档正文里有学号和真实姓名，实验报告是交给学校的原件，公开对招聘方也没增量信息。
+
+但"代码不公开"和"说不清自己干了什么"是两回事。所以单独写了一页，逐个说明这些项目做了什么、卡在哪、怎么解决的：
+
+→ [私有项目的技术说明](https://github.com/wangjunyu-dev/learning-journey/blob/main/private-projects.md)
+→ [编程成长轨迹](https://github.com/wangjunyu-dev/learning-journey)（按时间排的六个阶段，附文件时间戳证据）
 
 ## 技术栈
 
@@ -117,4 +148,3 @@
 GitHub：[@wangjunyu-dev](https://github.com/wangjunyu-dev) · Gitee：[@qwer4126](https://gitee.com/qwer4126)
 
 两个平台内容一致，随便哪个都能看。有问题开 issue，我会回。
-
