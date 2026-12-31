@@ -145,6 +145,6 @@ Java 课的进阶作业，照着"能真用"的标准写的：三级权限（管�
 
 ## 找到我
 
-GitHub：[@wangjunyu-dev](https://github.com/wangjunyu-dev) · Gitee：[@qwer4126](https://gitee.com/qwer4126)
+GitHub：[@wangjunyu-dev](https://github.com/wangjunyu-dev) · Gitee：[@wangjunyu-dev](https://gitee.com/wangjunyu-dev)
 
 两个平台内容一致，随便哪个都能看。有问题开 issue，我会回。
