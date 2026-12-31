@@ -1,6 +1,6 @@
-# 王俊宇
+# wangjunyu-dev
 
-软件工程 2025 级（大二），豫章师范学院。校创新创业中心信息化部部长。
+软件工程 2025 级（大二），某高校学生组织信息化部部长。
 
 说实话，我起步很晚。大一上才第一次打开 Visual Studio，装环境装了三个小时，`scanf` 少个 `&` 查了一晚上。现在也谈不上多厉害，写的东西里有一半回头看都想重写。
 
@@ -24,7 +24,7 @@
 
 线上还在跑。
 
-仓库：[cxcy-center-system](https://github.com/wangjunyu-dev/cxcy-center-system)（脱敏展示版）· 原型：[cxcy-ui-prototypes](https://github.com/wangjunyu-dev/cxcy-ui-prototypes) · [线上演示](http://124.222.69.201/api/index.html)
+仓库：[cxcy-center-system](https://github.com/wangjunyu-dev/cxcy-center-system)（脱敏展示版）· 原型：[cxcy-ui-prototypes](https://github.com/wangjunyu-dev/cxcy-ui-prototypes)
 
 ## 二、数字分身（本地 RAG）
 
